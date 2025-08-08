@@ -188,7 +188,7 @@ msgstr "Iterator"
 #: src/SUMMARY.md src/tuples-and-arrays/destructuring.md
 #, fuzzy
 msgid "Patterns and Destructuring"
-msgstr "Déstructuration des énumérations"
+msgstr "Déstructuration des tuples"
 
 #: src/SUMMARY.md src/tuples-and-arrays/exercise.md
 msgid "Exercise: Nested Arrays"
